@@ -1,0 +1,31 @@
+{
+  "name": "skill-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that exposes Claude Code skills as tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "skill-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "claude", "skills"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.25.0",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
